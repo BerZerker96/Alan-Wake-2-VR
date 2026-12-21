@@ -3,7 +3,7 @@
 
 <img width="2730" height="1536" alt="aw2" src="https://github.com/user-attachments/assets/8d054f33-a4a6-4736-b1f8-a6d79d93ba71" />
 
-# 🔦 Alan Wake 2 VR (AW2VR)
+# 🔦 Alan Wake 2 VR (AW2VR) 🔦
 
 **Play Alan Wake 2 (PC) in VR on any OpenXR headset**
 
@@ -78,7 +78,6 @@ More on the panel's **Hotkeys** tab.
 | 🧍 First person | Inside the head? Raise **Eyes in front of the head joint**, or use **Eyes from: feet** |
 | ➕ Crosshair | Exact on the aim with head aim on, or HUD tab → **HUD anchor: Game aim** |
 | ⏭️ Intro | Graphics tab → **Skip the logo videos** / **Skip the splash screen** (next start) |
-| 🕹️ Not yet | Motion controllers |
 
 ---
 
@@ -92,7 +91,6 @@ More on the panel's **Hotkeys** tab.
 | 📨 Anything else | VR panel → View → **Make a report folder**, zip it, send it with what you did. `SETUP` lines in `AW2VR\aw2vr.log` list setup problems |
 
 📚 Building: `source\README.md` · History: `CHANGELOG.md` · Technical notes: `NOTES.md`, `EXE_REPORT.md`
-
 ---
 
 ## 🙏 Credits
