@@ -21,7 +21,7 @@
 
 | Step | |
 |---|---|
-| 1️⃣ | Copy **`dxgi.dll`** and **`aw2vr_config.txt`** from `mod` into the folder with `AlanWake2.exe` (any store) |
+| 1️⃣ | Copy **`dxgi.dll`** and **`aw2vr_config.txt`** from `mod` into the folder with `AlanWake2.exe` |
 | 2️⃣ | Start your VR software, then the game |
 
 | If… | Do this |
