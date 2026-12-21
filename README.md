@@ -49,7 +49,6 @@ The game always runs in a window in VR; your own game settings file is not chang
 | 🪞 | **Symmetric view + edge fill** | Correct shadows and lighting, full sharpness; edges filled with a mirrored picture |
 | ⚡ | **Performance** | Foveated rendering, no pop-in at the edges, full-rate frame pacing |
 | 🎛️ | **VR panel** | In the headset, every setting and hotkey; gamepad, keyboard, mouse |
-| 🧬 | **Version and store agnostic** | Everything in the game found by pattern, nothing by address |
 
 ---
 
