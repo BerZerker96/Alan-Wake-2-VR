@@ -90,7 +90,6 @@ More on the panel's **Hotkeys** tab.
 | 📏 HUD / inventory not scaled or cut off | HUD tab → **UI scaled inside the game's page** (All UI / HUD and subtitles), applies at the next level or menu load |
 | 📨 Anything else | VR panel → View → **Make a report folder**, zip it, send it with what you did. `SETUP` lines in `AW2VR\aw2vr.log` list setup problems |
 
-📚 Building: `source\README.md` · History: `CHANGELOG.md` · Technical notes: `NOTES.md`, `EXE_REPORT.md`
 ---
 
 ## 🙏 Credits
