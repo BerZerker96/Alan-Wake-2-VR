@@ -11,7 +11,7 @@
 
 </div>
 
-![Uploading aw222.jpg…]()
+<img width="4719" height="2650" alt="aw222" src="https://github.com/user-attachments/assets/07302fd1-ff99-4c77-be5b-199c1b9c542b" />
 
 
 
