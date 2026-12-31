@@ -41,13 +41,11 @@ The game always runs in a window in VR; your own game settings file is not chang
 | 🧭 | **6DOF head tracking** | On the game's own camera; level horizon, shake filters, recentre with Space / F9 |
 | 🧍 | **First person** (End) | Eyes on the character's head bone |
 | 🎯 | **Head aim** | The game's aim follows your look (off / while aiming / always) |
-| 🧾 | **HUD as its own layer** | Scaled to 0.30, at 1.5 m depth, steady and clean in both eyes; world markers stay on their objects. The monitor shows no HUD while you play |
 | 🎬 | **Flat screen** | Pause menus, loading screens and video cutscenes on a big cinema screen (F6 holds it) |
 | 🪞 | **Symmetric view + width trim** | Correct shadows and lighting without drawing the far sides: about 1.07 x the headset's own width, on any headset |
 | 🧩 | **Edge fill** | The rim past the picture shows what the eye saw there last, at full sharpness, the same in both eyes |
 | ⚡ | **Performance** | Foveated rendering, no pop-in at the edges, full-rate frame pacing |
 | 🎛️ | **VR panel** | In the headset, every setting and hotkey; gamepad, keyboard, mouse |
-| 🧬 | **Version and store agnostic** | Everything in the game found by pattern, nothing by address |
 
 ---
 
