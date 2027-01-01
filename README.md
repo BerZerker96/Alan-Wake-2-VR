@@ -87,7 +87,7 @@ More on the panel's **Hotkeys** tab.
 | Who | What |
 |---|---|
 | **mark-mon** | The VR framework AW2VR is built on: XrBridge OpenXR host, vrkit VR panel, proxy loader, Stereo Rebuild |
-| **tig3rmast3r** | OSR, the reconstruction inside Stereo Warp (OFXR-Bridge / larp-vr, LGPL-3.0) |
+| **tig3rmast3r** | OSR, the reconstruction inside Stereo Warp (OFXR-Bridge , LGPL-3.0) |
 | **Tsuda Kageyu** | MinHook (BSD 2-Clause) |
 | **Omar Cornut** | Dear ImGui (MIT) |
 | **Khronos Group** | OpenXR SDK and loader (Apache 2.0) |
