@@ -54,7 +54,6 @@ The game always runs in a window in VR; your own game settings file is not chang
 | F8 | Method | Each eye gets | Graphics power |
 |---|---|---|---|
 | 1 | 🥇 **Stereo Rebuild** | New every frame: drawn, or rebuilt from the other eye + its own last picture | Lowest |
-| (2) | 🌀 **Stereo Warp**, hidden: Advanced → **Show Stereo Warp** | New every frame: drawn, or made from both eyes' newest pictures; works with or without DLSS / FSR vectors | Low + ~700 MB video memory |
 | 2 | 🔄 **Synchronized** | Its own picture, same moment, world moves at half rate | High |
 | 3 | ↔️ **Alternate eye** | Its own picture, the eyes one frame apart | High |
 | 4 / 5 | 🎬 Mono / flat screen | One picture | Lowest |
